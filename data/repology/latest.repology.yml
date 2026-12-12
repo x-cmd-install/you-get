@@ -11,6 +11,17 @@
     - prspkt@protonmail.com
   licenses:
     - MIT
+- repo: nix_stable_24_05
+  srcname: you-get
+  visiblename: you-get
+  version: 0.4.1650
+  origversion: null
+  status: outdated
+  summary: A tiny command line utility to download media contents from the web
+  maintainers:
+    - ryneeverett@gmail.com
+  licenses:
+    - MIT
 - repo: alpine_3_18
   subrepo: community
   srcname: you-get
@@ -137,6 +148,19 @@
   origversion: 0.4.1650-r3
   status: outdated
   summary: Tiny command line utility to download media contents
+  maintainers:
+    - prspkt@protonmail.com
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: you-get
+  binname: you-get-bash-completion
+  visiblename: you-get-bash-completion
+  version: 0.4.1650
+  origversion: 0.4.1650-r4
+  status: outdated
+  summary: Bash completions for you-get
   maintainers:
     - prspkt@protonmail.com
   licenses:
@@ -527,19 +551,6 @@
   origversion: 0.4.1650-r4
   status: outdated
   summary: Tiny command line utility to download media contents
-  maintainers:
-    - prspkt@protonmail.com
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: you-get
-  binname: you-get-bash-completion
-  visiblename: you-get-bash-completion
-  version: 0.4.1650
-  origversion: 0.4.1650-r4
-  status: outdated
-  summary: Bash completions for you-get
   maintainers:
     - prspkt@protonmail.com
   licenses:
@@ -686,17 +697,6 @@
     - MIT
   categories:
     - net-misc
-- repo: nix_stable_24_05
-  srcname: you-get
-  visiblename: you-get
-  version: 0.4.1650
-  origversion: null
-  status: outdated
-  summary: A tiny command line utility to download media contents from the web
-  maintainers:
-    - ryneeverett@gmail.com
-  licenses:
-    - MIT
 - repo: nix_stable_24_11
   srcname: you-get
   visiblename: you-get
@@ -797,7 +797,7 @@
     - you-get-zsh-completion
   visiblename: you-get
   version: 0.4.1743
-  origversion: 0.4.1743-3.1
+  origversion: 0.4.1743-3.2
   status: newest
   summary: Dumb downloader that scrapes the web
   licenses:
