@@ -11,17 +11,6 @@
     - prspkt@protonmail.com
   licenses:
     - MIT
-- repo: nix_stable_24_05
-  srcname: you-get
-  visiblename: you-get
-  version: 0.4.1650
-  origversion: null
-  status: outdated
-  summary: A tiny command line utility to download media contents from the web
-  maintainers:
-    - ryneeverett@gmail.com
-  licenses:
-    - MIT
 - repo: alpine_3_18
   subrepo: community
   srcname: you-get
@@ -697,6 +686,17 @@
     - MIT
   categories:
     - net-misc
+- repo: nix_stable_24_05
+  srcname: you-get
+  visiblename: you-get
+  version: 0.4.1650
+  origversion: null
+  status: outdated
+  summary: A tiny command line utility to download media contents from the web
+  maintainers:
+    - ryneeverett@gmail.com
+  licenses:
+    - MIT
 - repo: nix_stable_24_11
   srcname: you-get
   visiblename: you-get
@@ -837,6 +837,30 @@
     - MIT
   categories:
     - extra/base
+- repo: vaur
+  srcname: you-get
+  binname: you-get
+  visiblename: you-get
+  version: 0.4.1743
+  origversion: 0.4.1743-2
+  status: newest
+  summary: A YouTube/Youku/Niconico video downloader written in Python 3.
+  maintainers:
+    - chengscott@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: you-get-git
+  binname: you-get-git
+  visiblename: you-get-git
+  version: 0.4.1743.20250427.2600
+  origversion: 0.4.1743.20250427.2600-1
+  status: rolling
+  summary: A YouTube/Youku/Niconico video downloader written in Python 3.
+  maintainers:
+    - chengscott@aur
+  licenses:
+    - MIT
 - repo: void_x86_64
   subrepo: x86_64
   srcname: you-get
@@ -860,21 +884,3 @@
   summary: A YouTube/Youku/Niconico video downloader written in Python 3
   maintainers:
     - wonkru-dev@proton.me
-- repo: wikidata
-  srcname: Q102175238
-  visiblename: you-get
-  version: 0.4.1488
-  origversion: null
-  status: outdated
-  summary: tiny command-line utility to download media contents from the Web
-  licenses:
-    - MIT License
-- repo: wikidata
-  srcname: Q102175238
-  visiblename: you-get
-  version: 0.4.995
-  origversion: null
-  status: legacy
-  summary: tiny command-line utility to download media contents from the Web
-  licenses:
-    - MIT License
